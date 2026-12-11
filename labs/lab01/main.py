@@ -3,7 +3,11 @@
 #CS 31 Philip R 9/30/26
 
 print("Hello,world!")
+
+# Add two numbers
 print("10 + 55 =", 10 + 55)
+
+# Multiply three numbers
 print("2 x 3 x 10 =", 2 * 3 * 10)
 
 # create a variable
