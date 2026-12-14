@@ -1,0 +1,18 @@
+name,type,strength,agility,intelligence,endurance,speed,hp,win,losses
+Zoro,Special Ability User,15,8,19,11,16,105,2,2
+Franky,Brawler,9,11,17,6,11,100,0,1
+Chopper,Special Ability User,19,16,12,19,7,100,0,0
+Nico Robin,Special Ability User,6,8,9,20,13,100,0,0
+Incineroar,Special Ability User,14,15,17,11,11,100,0,0
+Baki,Brawler,17,16,8,6,8,100,0,0
+Ippo,Special Ability User,11,13,12,17,17,100,0,0
+Megaman,Swordman,17,15,5,17,20,100,0,0
+Spiderman,Swordman,12,14,12,12,8,100,0,0
+Venom,Swordman,16,9,13,18,19,100,1,0
+Wolerine,Brawler,14,10,14,15,19,100,0,0
+Hulk,Swordman,18,8,19,6,6,100,0,0
+Deadpool,Swordman,19,17,15,11,11,100,0,1
+Naruto,Swordman,21,16,17,16,11,100,3,2
+Tanjirou,Special Ability User,9,13,10,6,9,100,0,0
+Aang,Swordman,9,20,14,9,17,100,0,0
+Goku,Brawler,11,15,6,16,7,100,0,0
